@@ -41,7 +41,7 @@ AI agents now read the web and act for people, and few sites measure who comes k
 The site publishes a weekly report on its own, with an RSS feed and open CSV exports of the data. It stores no IP addresses and sets no cookies.
 
 <!-- live:start -->
-`live` 8 AI visits from 2 companies since 10 Dec 2026, no agent has signed yet. <sub>Refreshed 18 Dec 2026.</sub>
+`live` 8 AI visits from 2 companies since 10 Dec 2026, no agent has signed yet. <sub>Refreshed 19 Dec 2026.</sub>
 <!-- live:end -->
 
 ## How I work
