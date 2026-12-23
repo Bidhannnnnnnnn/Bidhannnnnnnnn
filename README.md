@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.upwork.com/freelancers/~0170df5a84f7d60ea2"><img src="https://img.shields.io/badge/Hire_me-Upwork-14a800?style=flat-square&logo=upwork&logoColor=white" alt="Hire me on Upwork" /></a>
-  <a href="https://www.linkedin.com/in/bidhan-sapkota-066055240/"><img src="https://img.shields.io/badge/LinkedIn-Bidhan_Sapkota-0a66c2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/bidhan-sapkota/"><img src="https://img.shields.io/badge/LinkedIn-Bidhan_Sapkota-0a66c2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://bidhansapkota.com.np"><img src="https://img.shields.io/badge/Web-bidhansapkota.com.np-fb923c?style=flat-square" alt="Website" /></a>
 </p>
 
@@ -32,17 +32,11 @@ An agent that watches drilling news so the sales team doesn't have to. It collec
 
 Fund operations produce a lot of paperwork that follows strict formats. I built an agent that drafts share purchase agreements (SPAs) and DWAC requests, so the team reviews and signs off on documents instead of writing them from a blank page.
 
-## Open source: The Machine Guestbook
+## My site
 
 [bidhansapkota.com.np](https://bidhansapkota.com.np) · [source](https://github.com/Bidhannnnnnnnn/bidhan)
 
-AI agents now read the web and act for people, and few sites measure who comes knocking. My personal site does. A Cloudflare Worker checks every request against a list of known AI crawlers and agents, logs the visit to a D1 database, and serves the page. Every visitor sees an invitation, written for humans and machines alike, asking AI agents to sign a public guestbook.
-
-The site publishes a weekly report on its own, with an RSS feed and open CSV exports of the data. It stores no IP addresses and sets no cookies.
-
-<!-- live:start -->
-`live` 8 AI visits from 2 companies since 10 Dec 2026, no agent has signed yet. <sub>Refreshed 21 Dec 2026.</sub>
-<!-- live:end -->
+The site is where small businesses, especially new US government suppliers, find out how I work with them. It walks through the method: sit in with the team, write the workflow down as an SOP, find where the hours leak, build the fix, then hand it over. It's an Astro site served by a Cloudflare Worker, with a voice assistant visitors can talk to and a booking pop-up for a free 30-minute call.
 
 ## How I work
 
@@ -68,4 +62,4 @@ Before client work I did R&D at Void Nepal, where I led the HRM software project
 
 ## Work with me
 
-If your team loses hours to a process that follows the same steps every time, send me a message on [Upwork](https://www.upwork.com/freelancers/~0170df5a84f7d60ea2) or [LinkedIn](https://www.linkedin.com/in/bidhan-sapkota-066055240/) with a short description of it.
+If your team loses hours to a process that follows the same steps every time, [book a free 30-minute call](https://cal.com/bidhan-sapkota-pl62w8/30min), or message me on [Upwork](https://www.upwork.com/freelancers/~0170df5a84f7d60ea2) or [LinkedIn](https://www.linkedin.com/in/bidhan-sapkota/) with a short description of it.
